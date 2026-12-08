@@ -26,10 +26,15 @@
 };
 
 &mmv {
-    x-input-code = <INPUT_REL_X>;
-    y-input-code = <INPUT_REL_Y>;
-    time-to-max-speed-ms = <500>;
-    acceleration-exponent = <1>;
+  acceleration-exponent = <1>;
+  time-to-max-speed-ms = <500>;
+  delay-ms = <0>;
+};
+
+&msc {
+  acceleration-exponent = <0>;
+  time-to-max-speed-ms = <300>;
+  delay-ms = <0>;
 };
 
 / {
