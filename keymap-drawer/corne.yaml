@@ -18,8 +18,8 @@ layers:
   - {t: R, h: '$$mdi:apple-keyboard-option$$'}
   - {t: S, h: '$$mdi:apple-keyboard-command$$'}
   - {t: T, h: '$$mdi:apple-keyboard-shift$$'}
-  - {t: G, h: 'Hyper+$$mdi:apple-keyboard-command$$'}
-  - {t: M, h: 'Sft+AltGr+Ctl+Gui+$$mdi:apple-keyboard-command$$'}
+  - G
+  - M
   - {t: N, h: '$$mdi:apple-keyboard-shift$$'}
   - {t: E, h: '$$mdi:apple-keyboard-command$$'}
   - {t: I, h: '$$mdi:apple-keyboard-option$$'}
@@ -61,7 +61,7 @@ layers:
   - {t: '$$mdi:apple-keyboard-option$$', h: OSM}
   - {t: '$$mdi:apple-keyboard-command$$', h: OSM}
   - {t: '$$mdi:apple-keyboard-shift$$', h: OSM}
-  - {t: 'Hyper+$$mdi:apple-keyboard-command$$', h: OSM}
+  - {t: ▽, type: trans}
   - $$mdi:arrow-left-bold$$
   - $$mdi:arrow-down-bold$$
   - $$mdi:arrow-up-bold$$
@@ -192,10 +192,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: '$$mdi:apple-keyboard-shift$$', h: OSM}
+  - {t: '$$mdi:apple-keyboard-command$$', h: OSM}
+  - {t: '$$mdi:apple-keyboard-option$$', h: OSM}
+  - {t: '$$mdi:apple-keyboard-control$$', h: OSM}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: '$$mdi:bluetooth-connect$$', h: '5'}
